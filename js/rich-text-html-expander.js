@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rich Text HTML Expander
 // @namespace    http://tampermonkey.net/
-// @version      2026-11-20_13-30
+// @version      2026-11-21_08-51
 // @description  Intercepts typing and inserts an expansion text via native HTML paste handling
 // @match        *://*/*
 // @grant        none
@@ -26,7 +26,7 @@
         "2th": "2<sup>th</sup>",
         "3th": "3<sup>th</sup>",
         ";ag": "CPHA Board of Directors Meeting - Wednesday, ${DATE \"MMMM D\" \"the third Wednesday of this month\"} at 1 pm<p>Please join us at the clubhouse on Wednesday, ${DATE \"MMMM D\" \"the third Wednesday of this month\"} at 1 pm for a meeting of the CPHA Board of Directors. <p> <p>The agenda is attached and is, as always, subject to change.<div><font size=\"4\" color=\"#0000ff\" face=\"georgia, serif\">—</font></div> <div><font size=\"4\" color=\"#0000ff\" face=\"georgia, serif\">John Costanzo</font></div> <div><font size=\"4\" color=\"#0000ff\" face=\"georgia, serif\">CPHA Board of Directors</font></div>",
-        ";amm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>Request to post approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"}meeting<p>Attached are approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"} meeting.<p>Please post them to the CPHA website.<p>​Thanks.<p>",
+        ";amm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>Request to post approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"} meeting<p>Attached are approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"} meeting.<p>Please post them to the CPHA website.<p>​Thanks.<p>",
         ";angry": "<img src=\"https://em-content.zobj.net/source/skype/289/angry-face_1f620.png\" width=\"42\" height=\"42\" alt=\"Angry Face on Skype Emoticons 1.2\"/>",
         ";bam": "<span style=\"font-size: x-large;\">💥</span>",
         ";beatingheart": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/beating-heart_1f493.gif\" width=\"42\" height=\"42\" alt=\"Beating Heart on Noto Color Emoji, Animated 14.0\"/>",

@@ -79,7 +79,7 @@ const fractionalTextToGlyphMap = {
  * @returns {number} The parsed amount as a decimal, or NaN if invalid.
  */
 function parseAmount( text ) {
-    text = text.trim( );
+    text = text.trim( ).replace( /,/g, "" );
     // Replace glyphs with their fractional text
     for ( const [ key, value ] of Object.entries( fractionalTextToGlyphMap ) ) {
         text = text.replace( value, " " + key + " " );
@@ -215,7 +215,7 @@ function updateAmounts( scaling_factor ) {
 function numberToFraction( number ) {
     // Handle whole numbers
     if ( Number.isInteger( number ) ) {
-        return "" + number;
+        return number.toLocaleString( "en-US" );
     }
 
     // Handle decimal numbers
@@ -243,14 +243,14 @@ function numberToFraction( number ) {
     }
 
     if ( numerator < precision )
-        return ( wholePart );
+        return wholePart.toLocaleString( "en-US" );
 
     let fraction = numerator + "/" + denominator;
     if ( fraction in fractionalTextToGlyphMap ) {
         fraction = fractionalTextToGlyphMap[ fraction ];
     }
 
-    return ( wholePart === 0 ? "" : wholePart + " " ) + fraction;
+    return ( wholePart === 0 ? "" : wholePart.toLocaleString( "en-US" ) + " " ) + fraction;
 }
 
 /**
