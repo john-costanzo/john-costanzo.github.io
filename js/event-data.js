@@ -1,4 +1,4 @@
-const eventDataVersion = "Sunday, 2026-12-06 20:05:13";
+const eventDataVersion = "Sunday, 2026-12-06 20:31:08";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1382,18 +1382,6 @@ const events = [
         location: "Boldrock 72 School House Road, Mills River, NC 28759",
     },
     {
-        url: "https://burntshirtvineyards.com/3400-club/events-calendar",
-        venue: "Burnt Shirt",
-        event_date: "2026-12-05",
-        start_time: "1:00 pm",
-        end_time: "4:00 pm",
-        name: `HIGH LONESOME VELVET`,
-        sort_time: "2026-12-05 13:00:00",
-        end_time_formatted: "2026-12-05 16:00",
-        detail: "None",
-        location: "Burnt Shirt 2695 Sugarloaf Road Vintners Table, Hendersonville, NC 28792",
-    },
-    {
         url: "https://pointlookoutvineyards.com/whats-happening",
         venue: "Point Lookout",
         event_date: "2026-12-05",
@@ -1440,18 +1428,6 @@ const events = [
         end_time_formatted: "2026-12-06 23:59",
         detail: "<a href='https://festivalnet.com/42083/Asheville-North-Carolina/Indie-Shows/The-Big-Crafty' target='_blank'> <em>link</em></a>",
         location: "Festival Net The Big Crafty",
-    },
-    {
-        url: "https://burntshirtvineyards.com/3400-club/events-calendar",
-        venue: "Burnt Shirt",
-        event_date: "2026-12-06",
-        start_time: "1:00 pm",
-        end_time: "4:00 pm",
-        name: `J STEPHENS`,
-        sort_time: "2026-12-06 13:00:00",
-        end_time_formatted: "2026-12-06 16:00",
-        detail: "None",
-        location: "Burnt Shirt 2695 Sugarloaf Road Vintners Table, Hendersonville, NC 28792",
     },
     {
         url: "https://www.millsriverbrewingco.com/events",
@@ -1884,6 +1860,18 @@ const events = [
         end_time_formatted: "2026-12-11 23:59",
         detail: "Step into an enchanting world with Greenville Ballet, Greenville’s professional Ballet Company, as they present \"The Nutcracker: Once Upon a Time in Greenville,\" a delightful twist on a beloved classic.\nOn a magical Christmas Eve, excitement fills the air as Clara and her brother, Fritz, eagerly await the evening\'s festivities. Friends and family arrive by train, reveling in the charm of Greenville’s picturesque Main Street, ready to join the celebration. The mysterious Herr Drosselmeyer, Clara\'s enigmatic godfather, makes a grand entrance, delighting everyone with gifts, including a unique nutcracker that holds a special place in Clara’s heart.\nAs the evening unfolds with laughter and joyful dancing, a playful mishap propels Herr Drosselmeyer into a whimsical adventure, guided by a twinkling star and glimpses of Clara’s remarkable future. Audiences will be captivated by the journey that features epic battles, magical realms of dancing sweets, and a stunning debutante ball. The story culminates in the breathtaking moment when Clara, now a beautiful bride, steps into her new life.\nThis charming production, infused with the spirit of Greenville, promises to leave spectators spellbound. Witness the courageous transformation of the Nutcracker from a wooden soldier to a valiant prince, and share in the heartwarming tale of Clara\'s blossoming love. Prepare to uncover the magic of Christmas Eve in this unforgettable celebration that weaves together dreams, adventure, and the joy of the season!",
         location: "Peace Center SW corner of Broad St. and Main St. Downtown Greenville, South Carolina",
+    },
+    {
+        url: "https://wlos.com/news/local/hendersonville-olde-fashioned-christmas-2026-rescheduled-december-11-weather",
+        venue: "Hendo Holidays",
+        event_date: "2026-12-11",
+        start_time: "5:00 pm",
+        end_time: "8:00 pm",
+        name: `Hendersonville downtown Olde Fashioned Christmas`,
+        sort_time: "2026-12-11 09:00:00",
+        end_time_formatted: "2026-12-11 16:00:00",
+        detail: "community members can still enjoy carolers, live music, ice sculpting and free Holly Jolly train rides at the historic courthouse",
+        location: "the Hendersonville historic courthouse",
     },
     {
         url: "https://guidonbrewing.com/event",
@@ -4214,6 +4202,18 @@ const events = [
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
+        url: "https://burntshirtvineyards.com/3400-club/events-calendar",
+        venue: "Burnt Shirt",
+        event_date: "2027-01-09",
+        start_time: "1:00 pm",
+        end_time: "4:00 pm",
+        name: `THE JACKTOWN RAMBLERS`,
+        sort_time: "2027-01-09 13:00:00",
+        end_time_formatted: "2027-01-09 16:00",
+        detail: "None",
+        location: "Burnt Shirt 2695 Sugarloaf Road Vintners Table, Hendersonville, NC 28792",
+    },
+    {
         url: "https://www.peacecenter.org/events",
         venue: "Peace Center",
         event_date: "2027-01-10",
@@ -4296,6 +4296,18 @@ const events = [
         end_time_formatted: "2027-01-15 22:30",
         detail: "Karaoke every Friday night from 6:30pm – 10:30pm. All ages are welcome.",
         location: "Guidon 415 8th Avenue E., Hendersonville, NC 28792",
+    },
+    {
+        url: "https://burntshirtvineyards.com/3400-club/events-calendar",
+        venue: "Burnt Shirt",
+        event_date: "2027-01-16",
+        start_time: "1:00 pm",
+        end_time: "4:00 pm",
+        name: `HIGHWAY 52 TRIO`,
+        sort_time: "2027-01-16 13:00:00",
+        end_time_formatted: "2027-01-16 16:00",
+        detail: "None",
+        location: "Burnt Shirt 2695 Sugarloaf Road Vintners Table, Hendersonville, NC 28792",
     },
     {
         url: "https://sierranevada.com/events/mills-river",
