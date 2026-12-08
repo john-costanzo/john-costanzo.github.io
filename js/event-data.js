@@ -1,4 +1,4 @@
-const eventDataVersion = "Monday, 2026-12-07 08:05:04";
+const eventDataVersion = "Monday, 2026-12-07 20:07:19";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1418,18 +1418,6 @@ const events = [
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
-        url: "https://southerwilliams.com/events",
-        venue: "Souther Williams",
-        event_date: "2026-12-07",
-        start_time: "11:00 am",
-        end_time: "1:00 pm",
-        name: `Christmas Mah Jongg`,
-        sort_time: "2026-12-07 11:00:00",
-        end_time_formatted: "2026-12-07 13:00",
-        detail: "🎄 Making Spirits Bright, One Tile at a Time! 🀄\n‘Tis the season for Cookies, Cocoa, Wine & a little Mah Jongg magic!\nJoin us this Mah Jongg Monday from 11am-1pm for Open Play at Souther Williams Vineyard. Our tasting room is all aglow with holiday sparkle, the cookies are waiting, the cocoa is warm, and, of course, the wine will be flowing!\nGather your friends, find a festive table, and let’s celebrate our love of Mah Jongg, friendship, and the joy of the season.\nMay your tiles be merry, your hands be winning, and your wine glass never empty! 🍷\n🎄 Monday | 11am-1pm\n🀄 Open Play\n📍 Souther Williams Vineyard\n✨ 21+ Venue",
-        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
-    },
-    {
         url: "https://calendar.google.com/calendar/u/0/embed?mode=agenda&src=trailsidebrewingco@gmail.com&ctz=America/New_York",
         venue: "Trailside",
         event_date: "2026-12-07",
@@ -1906,7 +1894,7 @@ const events = [
         name: `Bob Songster NC Roots Quartet | The Life & Legacy of Thelonious Monk`,
         sort_time: "2026-12-11 20:00:00",
         end_time_formatted: "2026-12-11 23:59",
-        detail: "Bob Songster NC Roots Quartet | The Life & Legacy of Thelonious Monk Fri, Dec 11 Bob Songster\'s NC Roots Quartet | The Life & Legacy of Thelonious Monk \n \n Bob Songster\'s NC Roots Quartet returns for a special tribute celebrating the life, music, and enduring legacy of Thelonious Monk, the groundbreaking pianist, composer, and North Carolina native whose unmistakable sound and revolutionary approach to improvisation helped reshape the course of modern jazz. \n \n Born in Rocky Mount, North Carolina, in 1917, Monk became one of the most original and influential voices in jazz history. A pioneering figure in the development of bebop, his unconventional harmonies, angular melodies, unexpected rhythms, and distinctive piano style challenged musical traditions and expanded the possibilities of jazz composition. Timeless works such as \'Round Midnight , Blue Monk , and Straight, No Chaser remain cornerstones of the jazz repertoire, inspiring generations of musicians around the world. \n \n Through inspired interpretations of Monk\'s celebrated compositions and explorations of his singular musical language, the NC Roots Quartet honors one of North Carolina\'s most extraordinary musical innovators. Join us for an evening celebrating creativity, improvisation, and the enduring genius of Thelonious Monk. \n \n Featuring: \n \n Alex Taub - Piano \n Peter Dimery - Tenor Saxophone \n Justin Watt - Drums \n Bob Songster - Bass \n \n Advance reservations are encouraged. Seating is limited. \n 08:00 PM SHOW 09:30 PM SHOW",
+        detail: "Bob Songster NC Roots Quartet | The Life & Legacy of Thelonious Monk Fri, Dec 11 Bob Songster\'s NC Roots Quartet | The Life & Legacy of Thelonious Monk \n \n Bob Songster\'s NC Roots Quartet returns for a special tribute celebrating the life, music, and enduring legacy of Thelonious Monk, the groundbreaking pianist, composer, and North Carolina native whose unmistakable sound and revolutionary approach to improvisation helped reshape the course of modern jazz. \n \n Born in Rocky Mount, North Carolina, in 1917, Monk became one of the most original and influential voices in jazz history. A pioneering figure in the development of bebop, his unconventional harmonies, angular melodies, unexpected rhythms, and distinctive piano style challenged musical traditions and expanded the possibilities of jazz composition. Timeless works such as \'Round Midnight , Blue Monk , and Straight, No Chaser remain cornerstones of the jazz repertoire, inspiring generations of musicians around the world. \n \n Through inspired interpretations of Monk\'s celebrated compositions and explorations of his singular musical language, the NC Roots Quartet honors one of North Carolina\'s most extraordinary musical innovators. Join us for an evening celebrating creativity, improvisation, and the enduring genius of Thelonious Monk. \n \n Featuring: \n \n Alex Taub - Piano \n Peter Dimery - Tenor Saxophone \n Justin Watt - Drums \n Bob Songster - Bass \n \n Advance reservations are encouraged. Seating is limited. \n (SOLD OUT) 08:00 PM SHOW 09:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -1930,7 +1918,7 @@ const events = [
         name: `Bob Songster NC Roots Quartet | The Life & Legacy of Thelonious Monk`,
         sort_time: "2026-12-11 21:30:00",
         end_time_formatted: "2026-12-11 23:59",
-        detail: "Bob Songster NC Roots Quartet | The Life & Legacy of Thelonious Monk Fri, Dec 11 Bob Songster\'s NC Roots Quartet | The Life & Legacy of Thelonious Monk \n \n Bob Songster\'s NC Roots Quartet returns for a special tribute celebrating the life, music, and enduring legacy of Thelonious Monk, the groundbreaking pianist, composer, and North Carolina native whose unmistakable sound and revolutionary approach to improvisation helped reshape the course of modern jazz. \n \n Born in Rocky Mount, North Carolina, in 1917, Monk became one of the most original and influential voices in jazz history. A pioneering figure in the development of bebop, his unconventional harmonies, angular melodies, unexpected rhythms, and distinctive piano style challenged musical traditions and expanded the possibilities of jazz composition. Timeless works such as \'Round Midnight , Blue Monk , and Straight, No Chaser remain cornerstones of the jazz repertoire, inspiring generations of musicians around the world. \n \n Through inspired interpretations of Monk\'s celebrated compositions and explorations of his singular musical language, the NC Roots Quartet honors one of North Carolina\'s most extraordinary musical innovators. Join us for an evening celebrating creativity, improvisation, and the enduring genius of Thelonious Monk. \n \n Featuring: \n \n Alex Taub - Piano \n Peter Dimery - Tenor Saxophone \n Justin Watt - Drums \n Bob Songster - Bass \n \n Advance reservations are encouraged. Seating is limited. \n 08:00 PM SHOW 09:30 PM SHOW",
+        detail: "Bob Songster NC Roots Quartet | The Life & Legacy of Thelonious Monk Fri, Dec 11 Bob Songster\'s NC Roots Quartet | The Life & Legacy of Thelonious Monk \n \n Bob Songster\'s NC Roots Quartet returns for a special tribute celebrating the life, music, and enduring legacy of Thelonious Monk, the groundbreaking pianist, composer, and North Carolina native whose unmistakable sound and revolutionary approach to improvisation helped reshape the course of modern jazz. \n \n Born in Rocky Mount, North Carolina, in 1917, Monk became one of the most original and influential voices in jazz history. A pioneering figure in the development of bebop, his unconventional harmonies, angular melodies, unexpected rhythms, and distinctive piano style challenged musical traditions and expanded the possibilities of jazz composition. Timeless works such as \'Round Midnight , Blue Monk , and Straight, No Chaser remain cornerstones of the jazz repertoire, inspiring generations of musicians around the world. \n \n Through inspired interpretations of Monk\'s celebrated compositions and explorations of his singular musical language, the NC Roots Quartet honors one of North Carolina\'s most extraordinary musical innovators. Join us for an evening celebrating creativity, improvisation, and the enduring genius of Thelonious Monk. \n \n Featuring: \n \n Alex Taub - Piano \n Peter Dimery - Tenor Saxophone \n Justin Watt - Drums \n Bob Songster - Bass \n \n Advance reservations are encouraged. Seating is limited. \n (SOLD OUT) 08:00 PM SHOW 09:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -2316,6 +2304,18 @@ const events = [
         end_time_formatted: "2026-12-14 00:00",
         detail: "None",
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
+    },
+    {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2026-12-14",
+        start_time: "11:00 am",
+        end_time: "1:00 pm",
+        name: `Mah Jongg Monday Open Play`,
+        sort_time: "2026-12-14 11:00:00",
+        end_time_formatted: "2026-12-14 13:00",
+        detail: "Who says Mondays have to be boring?\nTrade the office chair for a vineyard view and join us for Mah Jongg Open Play on Monday’s from 11:00am-1:00pm at Souther Williams Vineyard.\nBring your board, bring your friends, or pull up a chair and meet some new ones. Between the clack of the tiles and the swirl of a wine glass, Mondays suddenly become something to look forward to. If you don’t have a board no worries, there is always a table to play at with friends.\nOpen Play 11-1pm\nAward-Winning NC Wines\nNew Friends Welcome\nRelaxing Vineyard Setting\nLet us know you’re coming so we can have tables set up for you and your crew. ([email protected]) also let us know if you are a beginner or experienced player.\nMust be 21+ to play.",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
     },
     {
         url: "https://calendar.google.com/calendar/u/0/embed?mode=agenda&src=trailsidebrewingco@gmail.com&ctz=America/New_York",
@@ -3146,6 +3146,18 @@ const events = [
         location: "Stoneashe 736 Green Mountain Rd. Hendersonville, NC 28792",
     },
     {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2026-12-21",
+        start_time: "11:00 am",
+        end_time: "1:00 pm",
+        name: `Mah Jongg Monday at the Vineyard`,
+        sort_time: "2026-12-21 11:00:00",
+        end_time_formatted: "2026-12-21 13:00",
+        detail: "Who says Mondays have to be boring?\nTrade the office chair for a vineyard view and join us for Mah Jongg Open Play on Monday’s from 11:00am-1:00pm at Souther Williams Vineyard.\nBring your board, bring your friends, or pull up a chair and meet some new ones. Between the clack of the tiles and the swirl of a wine glass, Mondays suddenly become something to look forward to. If you don’t have a board no worries, there is always a table to play at with friends.\nOpen Play 11-1pm\nAward-Winning NC Wines\nNew Friends Welcome\nRelaxing Vineyard Setting\nLet us know you’re coming so we can have tables set up for you and your crew. ([email protected]) also let us know if you are a beginner or experienced player.\nMust be 21+ to play.",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
+    },
+    {
         url: "https://dryfallsbrewing.com",
         venue: "Dry Falls",
         event_date: "2026-12-21",
@@ -3638,6 +3650,18 @@ const events = [
         location: "Trailside 873 Lennox Park Drive Hendersonville NC 28739",
     },
     {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2026-12-28",
+        start_time: "11:00 am",
+        end_time: "1:00 pm",
+        name: `Mah Jongg Monday Open Play`,
+        sort_time: "2026-12-28 11:00:00",
+        end_time_formatted: "2026-12-28 13:00",
+        detail: "Who says Mondays have to be boring?\nTrade the office chair for a vineyard view and join us for Mah Jongg Open Play on Monday’s from 11:00am-1:00pm at Souther Williams Vineyard.\nBring your board, bring your friends, or pull up a chair and meet some new ones. Between the clack of the tiles and the swirl of a wine glass, Mondays suddenly become something to look forward to. If you don’t have a board no worries, there is always a table to play at with friends.\nOpen Play 11-1pm\nAward-Winning NC Wines\nNew Friends Welcome\nRelaxing Vineyard Setting\nLet us know you’re coming so we can have tables set up for you and your crew. ([email protected]) also let us know if you are a beginner or experienced player.\nMust be 21+ to play.",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
+    },
+    {
         url: "https://dryfallsbrewing.com",
         venue: "Dry Falls",
         event_date: "2026-12-28",
@@ -3806,6 +3830,18 @@ const events = [
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2026-12-31",
+        start_time: "11:00 am",
+        end_time: "6:00 pm",
+        name: `Closed New Years Eve`,
+        sort_time: "2026-12-31 11:00:00",
+        end_time_formatted: "2026-12-31 18:00",
+        detail: "None",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
+    },
+    {
         url: "https://dryfallsbrewing.com",
         venue: "Dry Falls",
         event_date: "2026-12-31",
@@ -3876,6 +3912,18 @@ const events = [
         end_time_formatted: "2027-01-01 23:59",
         detail: "None",
         location: "Stoneashe 736 Green Mountain Rd. Hendersonville, NC 28792",
+    },
+    {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2027-01-01",
+        start_time: "11:00 am",
+        end_time: "6:00 pm",
+        name: `Closed New Years Day`,
+        sort_time: "2027-01-01 11:00:00",
+        end_time_formatted: "2027-01-01 18:00",
+        detail: "None",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
     },
     {
         url: "https://guidonbrewing.com/event",
@@ -4272,6 +4320,18 @@ const events = [
         end_time_formatted: "2027-01-16 23:59",
         detail: "Step into an otherworldly experience with NoGravity Theatre’s Divinia Commedia Reloaded. Their reinterpretation of Dante’s Divina Commedia (The Divine Comedy) pushes the boundaries of theatrical illusion. Dancers seem to defy gravity with physically impossible maneuvers—they float, walk upside down, create human sculptures that don’t follow the rules of physics. This jaw-dropping performance melds beauty, dreams, marvel,and illusion into “a performance that leaves you stunned by its wonder. Electrifying. This truly is a Theatre of Marvels” (Michelle Castelletti, Oxford Arts Festival). \n\nNoGravity Theatre was founded in Rome, Italy, in 2005. \nInspired by classical Italian arts, NoGravity is a multi-disciplinary, one-of-a-kind performing arts company. \nNoGravity perfected the technique of connecting stage action and its mirrored reflection, creating an entirely new and mind-boggling perspective for audiences.",
         location: "Peace Center SW corner of Broad St. and Main St. Downtown Greenville, South Carolina",
+    },
+    {
+        url: "https://sierranevada.com/events/mills-river",
+        venue: "Sierra Nevada",
+        event_date: "2027-01-17",
+        start_time: "2:00 pm",
+        end_time: "5:00 pm",
+        name: `Phuncle Sam & The Outriders`,
+        sort_time: "2027-01-17 14:00:00",
+        end_time_formatted: "2027-01-17 17:00",
+        detail: "A Two-fer of local Grateful Dead tribute bands",
+        location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
     },
     {
         url: "https://guidonbrewing.com/event",
