@@ -1,4 +1,4 @@
-const eventDataVersion = "Saturday, 2026-12-12 14:53:29";
+const eventDataVersion = "Saturday, 2026-12-12 20:02:41";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1550,18 +1550,6 @@ const events = [
         location: "Mills River Brewing 336 Banner Farm Road Mills River, NC 28759",
     },
     {
-        url: "https://dryfallsbrewing.com",
-        venue: "Dry Falls",
-        event_date: "2026-12-12",
-        start_time: "12:00 pm",
-        end_time: "8:00 pm",
-        name: `Food Truck: Never Blue`,
-        sort_time: "2026-12-12 12:00:00",
-        end_time_formatted: "2026-12-12 20:00",
-        detail: "None",
-        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
-    },
-    {
         url: "https://www.sabrewery.com/events/2026-12",
         venue: "Southern App",
         event_date: "2026-12-12",
@@ -1572,18 +1560,6 @@ const events = [
         end_time_formatted: "2026-12-12 13:00",
         detail: "Get your weekend off to a great start with our Saturday yoga class at the brewery!\nBring your own yoga mat and props and enjoy a great workout and stress relief.\nClass…",
         location: "Southern App 822 Locust St, Hendersonville, NC 28792",
-    },
-    {
-        url: "https://southerwilliams.com/events",
-        venue: "Souther Williams",
-        event_date: "2026-12-12",
-        start_time: "12:00 pm",
-        end_time: "5:00 pm",
-        name: `Bistro Betty - Food Truck`,
-        sort_time: "2026-12-12 12:00:00",
-        end_time_formatted: "2026-12-12 17:00",
-        detail: "None",
-        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
     },
     {
         url: "https://burntshirtvineyards.com/3400-club/events-calendar",
@@ -1608,30 +1584,6 @@ const events = [
         end_time_formatted: "2026-12-12 17:00",
         detail: "None",
         location: "Mills River Brewing 336 Banner Farm Road Mills River, NC 28759",
-    },
-    {
-        url: "https://pointlookoutvineyards.com/whats-happening",
-        venue: "Point Lookout",
-        event_date: "2026-12-12",
-        start_time: "2:00 pm",
-        end_time: "6:00 pm",
-        name: `Truffle & Wine Pairing`,
-        sort_time: "2026-12-12 14:00:00",
-        end_time_formatted: "2026-12-12 18:00",
-        detail: "None",
-        location: "Point Lookout 408 Appleola Rd, Hendersonville, NC 28792",
-    },
-    {
-        url: "https://southerwilliams.com/events",
-        venue: "Souther Williams",
-        event_date: "2026-12-12",
-        start_time: "2:00 pm",
-        end_time: "5:00 pm",
-        name: `Izzi Hughes - Live Music`,
-        sort_time: "2026-12-12 14:00:00",
-        end_time_formatted: "2026-12-12 17:00",
-        detail: "None",
-        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
     },
     {
         url: "https://www.saintpaulfarms.com/vineyard-events",
@@ -1774,7 +1726,7 @@ const events = [
         name: `My Favorite Things | Shana Tucker Quartet`,
         sort_time: "2026-12-12 20:00:00",
         end_time_formatted: "2026-12-12 23:59",
-        detail: "My Favorite Things | Shana Tucker Quartet Sat, Dec 12 Shana Tucker Quartet | Sat, Dec 12 | 8:00 & 9:30pm \n \n Join renowned vocalist, cellist and storyteller Shana Tucker and her dynamic piano trio for a festive return to Hotel Eve to celebrate the music of the holidays. Featuring Christmas classics, charming seasonal originals, jingle bell sing-alongs, and plenty of laughs, Shana’s song-storytelling is sure to spark joy to the world…or at least in the hearts of those present on this night! \n \n \"Meanwhile, beautiful intensity exudes from the “chambersoul” of Shana Tucker, a singer-songwriter whose main instrument is the cello. Her original gumbo of jazz, folk and R&B evokes the spirit of Bill Withers and Esperanza Spalding.\" — Sylvia Pfeiffenberger, INDYWEEK \n \n ||: www.shanatucker.com :|| \n \n Featuring: \n Shana Tucker -Vocals & Cello (Norah Jones- Opener, Lisa Fischer, Nnenna Freelon, Meshell Ndegeocello, Cirque du Soleil) \n Christian Tamburr -Piano (Dave Brubeck, Kenny Barron, Clark Terry, James Moody, Julio Iglesias, Jazz at Lincoln Center) \n Matt Booth -Bass (Cyrille Aimée, Irma Thomas, Sean Jones, Lynne Arriale, Johnny Vidacovich) \n Al Sergel - Drums (Bob Mintzer, Nnenna Freelon, Marcus Printup, Frank Kimbrough, Ricky Skaggs) \n \n Advance Reservations are Strongly Recommended | $15 \n (SOLD OUT) 08:00 PM SHOW 09:30 PM SHOW",
+        detail: "My Favorite Things | Shana Tucker Quartet Sat, Dec 12 Shana Tucker Quartet | Sat, Dec 12 | 8:00 & 9:30pm \n \n Join renowned vocalist, cellist and storyteller Shana Tucker and her dynamic piano trio for a festive return to Hotel Eve to celebrate the music of the holidays. Featuring Christmas classics, charming seasonal originals, jingle bell sing-alongs, and plenty of laughs, Shana’s song-storytelling is sure to spark joy to the world…or at least in the hearts of those present on this night! \n \n \"Meanwhile, beautiful intensity exudes from the “chambersoul” of Shana Tucker, a singer-songwriter whose main instrument is the cello. Her original gumbo of jazz, folk and R&B evokes the spirit of Bill Withers and Esperanza Spalding.\" — Sylvia Pfeiffenberger, INDYWEEK \n \n ||: www.shanatucker.com :|| \n \n Featuring: \n Shana Tucker -Vocals & Cello (Norah Jones- Opener, Lisa Fischer, Nnenna Freelon, Meshell Ndegeocello, Cirque du Soleil) \n Christian Tamburr -Piano (Dave Brubeck, Kenny Barron, Clark Terry, James Moody, Julio Iglesias, Jazz at Lincoln Center) \n Matt Booth -Bass (Cyrille Aimée, Irma Thomas, Sean Jones, Lynne Arriale, Johnny Vidacovich) \n Al Sergel - Drums (Bob Mintzer, Nnenna Freelon, Marcus Printup, Frank Kimbrough, Ricky Skaggs) \n \n Advance Reservations are Strongly Recommended | $15 \n (SOLD OUT) 08:00 PM SHOW (SOLD OUT) 09:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -1798,7 +1750,7 @@ const events = [
         name: `My Favorite Things | Shana Tucker Quartet`,
         sort_time: "2026-12-12 21:30:00",
         end_time_formatted: "2026-12-12 23:59",
-        detail: "My Favorite Things | Shana Tucker Quartet Sat, Dec 12 Shana Tucker Quartet | Sat, Dec 12 | 8:00 & 9:30pm \n \n Join renowned vocalist, cellist and storyteller Shana Tucker and her dynamic piano trio for a festive return to Hotel Eve to celebrate the music of the holidays. Featuring Christmas classics, charming seasonal originals, jingle bell sing-alongs, and plenty of laughs, Shana’s song-storytelling is sure to spark joy to the world…or at least in the hearts of those present on this night! \n \n \"Meanwhile, beautiful intensity exudes from the “chambersoul” of Shana Tucker, a singer-songwriter whose main instrument is the cello. Her original gumbo of jazz, folk and R&B evokes the spirit of Bill Withers and Esperanza Spalding.\" — Sylvia Pfeiffenberger, INDYWEEK \n \n ||: www.shanatucker.com :|| \n \n Featuring: \n Shana Tucker -Vocals & Cello (Norah Jones- Opener, Lisa Fischer, Nnenna Freelon, Meshell Ndegeocello, Cirque du Soleil) \n Christian Tamburr -Piano (Dave Brubeck, Kenny Barron, Clark Terry, James Moody, Julio Iglesias, Jazz at Lincoln Center) \n Matt Booth -Bass (Cyrille Aimée, Irma Thomas, Sean Jones, Lynne Arriale, Johnny Vidacovich) \n Al Sergel - Drums (Bob Mintzer, Nnenna Freelon, Marcus Printup, Frank Kimbrough, Ricky Skaggs) \n \n Advance Reservations are Strongly Recommended | $15 \n (SOLD OUT) 08:00 PM SHOW 09:30 PM SHOW",
+        detail: "My Favorite Things | Shana Tucker Quartet Sat, Dec 12 Shana Tucker Quartet | Sat, Dec 12 | 8:00 & 9:30pm \n \n Join renowned vocalist, cellist and storyteller Shana Tucker and her dynamic piano trio for a festive return to Hotel Eve to celebrate the music of the holidays. Featuring Christmas classics, charming seasonal originals, jingle bell sing-alongs, and plenty of laughs, Shana’s song-storytelling is sure to spark joy to the world…or at least in the hearts of those present on this night! \n \n \"Meanwhile, beautiful intensity exudes from the “chambersoul” of Shana Tucker, a singer-songwriter whose main instrument is the cello. Her original gumbo of jazz, folk and R&B evokes the spirit of Bill Withers and Esperanza Spalding.\" — Sylvia Pfeiffenberger, INDYWEEK \n \n ||: www.shanatucker.com :|| \n \n Featuring: \n Shana Tucker -Vocals & Cello (Norah Jones- Opener, Lisa Fischer, Nnenna Freelon, Meshell Ndegeocello, Cirque du Soleil) \n Christian Tamburr -Piano (Dave Brubeck, Kenny Barron, Clark Terry, James Moody, Julio Iglesias, Jazz at Lincoln Center) \n Matt Booth -Bass (Cyrille Aimée, Irma Thomas, Sean Jones, Lynne Arriale, Johnny Vidacovich) \n Al Sergel - Drums (Bob Mintzer, Nnenna Freelon, Marcus Printup, Frank Kimbrough, Ricky Skaggs) \n \n Advance Reservations are Strongly Recommended | $15 \n (SOLD OUT) 08:00 PM SHOW (SOLD OUT) 09:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -3310,7 +3262,7 @@ const events = [
         name: `Brad Walker\'s 2nd Annual Holiday Homecoming Show & Special Guests`,
         sort_time: "2026-12-26 19:00:00",
         end_time_formatted: "2026-12-26 23:59",
-        detail: "Brad Walker\'s 2nd Annual Holiday Homecoming Show & Special Guests Sat, Dec 26 One of New Orleans\' most sought-after saxophonists, composers, and bandleaders, Brad Walker returns to Asheville for his second annual Homecoming Show at Hotel Eve. A celebrated performer with an extensive career spanning jazz, soul, and contemporary music, Walker reunites with some of the region\'s finest musicians for a special evening featuring an expanded ensemble and exceptional guest artists. \n \n A celebrated figure in the New Orleans music scene, Walker has performed and recorded with artists including Sturgill Simpson, PJ Morton, Anders Osborne, George Porter Jr., Stanton Moore, and The Revivalists. His career includes appearances on Saturday Night Live , The Tonight Show , and the Grammy Awards, as well as performances at Red Rocks, the Ryman Auditorium, and the New Orleans Jazz & Heritage Festival. \n \n A multiple OffBeat Best of the Beat nominee, Walker has released an acclaimed catalog of original music, including A Sliver of Catharsis and Quintet , the latter earning a four-star review in DownBeat . \n \n FEATURING \n Brad Walker: Saxophone, Loops & Effects \n Alex Taub: Keys \n Zack Page: Bass \n Al Sergel: Drums \n \n SPECIAL GUESTS \n Don Mikkelsen: Trombone \n Peter Dimery: Tenor Saxophone \n Justin Ray: Trumpet \n Naomie April: Vocals \n \n Join us for a special homecoming performance bringing together Walker\'s New Orleans musical influences and Asheville roots for an evening of exceptional live jazz. \n \n $20/Advance reservations strongly recommended. Limited seating. \n Read More (SOLD OUT) 07:00 PM SHOW 09:00 PM SHOW",
+        detail: "Brad Walker\'s 2nd Annual Holiday Homecoming Show & Special Guests Sat, Dec 26 One of New Orleans\' most sought-after saxophonists, composers, and bandleaders, Brad Walker returns to Asheville for his second annual Homecoming Show at Hotel Eve. A celebrated performer with an extensive career spanning jazz, soul, and contemporary music, Walker reunites with some of the region\'s finest musicians for a special evening featuring an expanded ensemble and exceptional guest artists. \n \n A celebrated figure in the New Orleans music scene, Walker has performed and recorded with artists including Sturgill Simpson, PJ Morton, Anders Osborne, George Porter Jr., Stanton Moore, and The Revivalists. His career includes appearances on Saturday Night Live , The Tonight Show , and the Grammy Awards, as well as performances at Red Rocks, the Ryman Auditorium, and the New Orleans Jazz & Heritage Festival. \n \n A multiple OffBeat Best of the Beat nominee, Walker has released an acclaimed catalog of original music, including A Sliver of Catharsis and Quintet , the latter earning a four-star review in DownBeat . \n \n FEATURING \n Brad Walker: Saxophone, Loops & Effects \n Alex Taub: Keys \n Zack Page: Bass \n Al Sergel: Drums \n \n SPECIAL GUESTS \n Don Mikkelsen: Trombone \n Peter Dimery: Tenor Saxophone \n Justin Ray: Trumpet \n Naomie April: Vocals \n \n Join us for a special homecoming performance bringing together Walker\'s New Orleans musical influences and Asheville roots for an evening of exceptional live jazz. \n \n $20/Advance reservations strongly recommended. Limited seating. \n Read More (SOLD OUT) 07:00 PM SHOW (SOLD OUT) 09:00 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -3334,7 +3286,7 @@ const events = [
         name: `Brad Walker\'s 2nd Annual Holiday Homecoming Show & Special Guests`,
         sort_time: "2026-12-26 21:00:00",
         end_time_formatted: "2026-12-26 23:59",
-        detail: "Brad Walker\'s 2nd Annual Holiday Homecoming Show & Special Guests Sat, Dec 26 One of New Orleans\' most sought-after saxophonists, composers, and bandleaders, Brad Walker returns to Asheville for his second annual Homecoming Show at Hotel Eve. A celebrated performer with an extensive career spanning jazz, soul, and contemporary music, Walker reunites with some of the region\'s finest musicians for a special evening featuring an expanded ensemble and exceptional guest artists. \n \n A celebrated figure in the New Orleans music scene, Walker has performed and recorded with artists including Sturgill Simpson, PJ Morton, Anders Osborne, George Porter Jr., Stanton Moore, and The Revivalists. His career includes appearances on Saturday Night Live , The Tonight Show , and the Grammy Awards, as well as performances at Red Rocks, the Ryman Auditorium, and the New Orleans Jazz & Heritage Festival. \n \n A multiple OffBeat Best of the Beat nominee, Walker has released an acclaimed catalog of original music, including A Sliver of Catharsis and Quintet , the latter earning a four-star review in DownBeat . \n \n FEATURING \n Brad Walker: Saxophone, Loops & Effects \n Alex Taub: Keys \n Zack Page: Bass \n Al Sergel: Drums \n \n SPECIAL GUESTS \n Don Mikkelsen: Trombone \n Peter Dimery: Tenor Saxophone \n Justin Ray: Trumpet \n Naomie April: Vocals \n \n Join us for a special homecoming performance bringing together Walker\'s New Orleans musical influences and Asheville roots for an evening of exceptional live jazz. \n \n $20/Advance reservations strongly recommended. Limited seating. \n Read More (SOLD OUT) 07:00 PM SHOW 09:00 PM SHOW",
+        detail: "Brad Walker\'s 2nd Annual Holiday Homecoming Show & Special Guests Sat, Dec 26 One of New Orleans\' most sought-after saxophonists, composers, and bandleaders, Brad Walker returns to Asheville for his second annual Homecoming Show at Hotel Eve. A celebrated performer with an extensive career spanning jazz, soul, and contemporary music, Walker reunites with some of the region\'s finest musicians for a special evening featuring an expanded ensemble and exceptional guest artists. \n \n A celebrated figure in the New Orleans music scene, Walker has performed and recorded with artists including Sturgill Simpson, PJ Morton, Anders Osborne, George Porter Jr., Stanton Moore, and The Revivalists. His career includes appearances on Saturday Night Live , The Tonight Show , and the Grammy Awards, as well as performances at Red Rocks, the Ryman Auditorium, and the New Orleans Jazz & Heritage Festival. \n \n A multiple OffBeat Best of the Beat nominee, Walker has released an acclaimed catalog of original music, including A Sliver of Catharsis and Quintet , the latter earning a four-star review in DownBeat . \n \n FEATURING \n Brad Walker: Saxophone, Loops & Effects \n Alex Taub: Keys \n Zack Page: Bass \n Al Sergel: Drums \n \n SPECIAL GUESTS \n Don Mikkelsen: Trombone \n Peter Dimery: Tenor Saxophone \n Justin Ray: Trumpet \n Naomie April: Vocals \n \n Join us for a special homecoming performance bringing together Walker\'s New Orleans musical influences and Asheville roots for an evening of exceptional live jazz. \n \n $20/Advance reservations strongly recommended. Limited seating. \n Read More (SOLD OUT) 07:00 PM SHOW (SOLD OUT) 09:00 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -3650,6 +3602,18 @@ const events = [
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2026-12-31",
+        start_time: "11:00 am",
+        end_time: "6:00 pm",
+        name: `Closed New Years Eve`,
+        sort_time: "2026-12-31 11:00:00",
+        end_time_formatted: "2026-12-31 18:00",
+        detail: "None",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
+    },
+    {
         url: "https://dryfallsbrewing.com",
         venue: "Dry Falls",
         event_date: "2026-12-31",
@@ -3768,6 +3732,18 @@ const events = [
         end_time_formatted: "2027-01-01 23:59",
         detail: "None",
         location: "Stoneashe 736 Green Mountain Rd. Hendersonville, NC 28792",
+    },
+    {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2027-01-01",
+        start_time: "11:00 am",
+        end_time: "6:00 pm",
+        name: `Closed New Years Day`,
+        sort_time: "2027-01-01 11:00:00",
+        end_time_formatted: "2027-01-01 18:00",
+        detail: "None",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
     },
     {
         url: "https://guidonbrewing.com/event",
@@ -4296,6 +4272,18 @@ const events = [
         end_time_formatted: "2027-01-15 22:30",
         detail: "Karaoke every Friday night from 6:30pm – 10:30pm. All ages are welcome.",
         location: "Guidon 415 8th Avenue E., Hendersonville, NC 28792",
+    },
+    {
+        url: "https://dryfallsbrewing.com",
+        venue: "Dry Falls",
+        event_date: "2027-01-15",
+        start_time: "7:00 pm",
+        end_time: "9:00 pm",
+        name: `Event: Knowledge Knockout`,
+        sort_time: "2027-01-15 19:00:00",
+        end_time_formatted: "2027-01-15 21:00",
+        detail: "None",
+        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
         url: "https://sierranevada.com/events/mills-river",
