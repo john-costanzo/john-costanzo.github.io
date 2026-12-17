@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rich Text HTML Expander
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-16_14-37
+// @version      2026-12-16_20-29
 // @description  Intercepts typing and inserts an expansion text via native HTML paste handling
 // @match        *://*/*
 // @grant        none
@@ -27,14 +27,14 @@
         "2th": "2<sup>th</sup>",
         "3th": "3<sup>th</sup>",
         ";ag": "${CURSOR}CPHA Board of Directors Meeting - Wednesday, ${DATE \"MMMM D\" \"the third Wednesday of this month\"} at 1 pm<p>Please join us at the clubhouse on Wednesday, ${DATE \"MMMM D\" \"the third Wednesday of this month\"} at 1 pm for a meeting of the CPHA Board of Directors. <p> <p>The agenda is attached and is, as always, subject to change.<div><font size=\"4\" color=\"#0000ff\" face=\"georgia, serif\">—</font></div> <div><font size=\"4\" color=\"#0000ff\" face=\"georgia, serif\">John Costanzo</font></div> <div><font size=\"4\" color=\"#0000ff\" face=\"georgia, serif\">CPHA Board of Directors</font></div>",
-        ";amm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>Request to post approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"} meeting<p>Attached are approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"} meeting.<p>Please post them to the CPHA website.<p>​Thanks.<p>",
+        ";amm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>${CURSOR}Request to post approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"} meeting<p>Attached are approved CPHA Board meeting minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of last month\"} meeting.<p>Please post them to the CPHA website.<p>​Thanks.<p>",
         ";angry": "<img src=\"https://em-content.zobj.net/source/skype/289/angry-face_1f620.png\" width=\"42\" height=\"42\" alt=\"Angry Face on Skype Emoticons 1.2\"/>",
         ";bam": "<span style=\"font-size: x-large;\">💥</span>",
         ";beatingheart": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/beating-heart_1f493.gif\" width=\"42\" height=\"42\" alt=\"Beating Heart on Noto Color Emoji, Animated 14.0\"/>",
         ";bdm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>Draft minutes from the ${DATE \"MMMM D, YYYY\" \"third Wednesday of this month\"} board meeting<p>Attached are draft meeting minutes for the ${DATE \"MMMM D, YYYY\" \"third Wednesday of this month\"} board meeting. Feel free to review them and provide comments to me.<p>I'll post them by <b>${DATE \"DDDD, MMMM D, YYYY\" +3D}</b>.<p>Thanks.​",
         ";bem": "<style type=\"text/css\">div, li, p {font-size:large;}</style>​Draft executive session minutes for ${DATE \"DDDD, MMMM D, YYYY\" \"most recent Tuesday\"}<p>Attached, please find draft workshop minutes for ${DATE \"DDDD, MMMM D, YYYY\" \"most recent Tuesday\"}. They are attached as well as posted to the Board-only's File Cabinet under “Executive Sessions.”​ ​​I welcome your feedback.<p>I'll reflect your comments and remove the draft status by <b>${DATE \"DDDD, MMMM D, YYYY\" +3D}</b>.<p>",
         ";bh": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/beating-heart_1f493.gif\" width=\"42\" height=\"42\" alt=\"Beating Heart on Noto Color Emoji, Animated 14.0\"/>",
-        ";bwm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>​Draft workshop minutes for ${DATE \"DDDD, MMMM D, YYYY\" \"most recent Tuesday\"}<p>Attached, please find draft workshop minutes for ${DATE \"DDDD, MMMM D, YYYY\" \"most recent Tuesday\"}. They are attached as well as posted to the Board-only's File Cabinet under “Workshops.”​ ​​I welcome your feedback.<p>I'll reflect your comments and remove the draft status by <b>${DATE \"DDDD, MMMM D, YYYY\" +3D}</b>.<p>",
+        ";bwm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>​${CURSOR}Draft workshop minutes for ${DATE \"DDDD, MMMM D, YYYY\" \"most recent Tuesday\"}<p>Attached, please find draft workshop minutes for ${DATE \"DDDD, MMMM D, YYYY\" \"most recent Tuesday\"}. They are attached as well as posted to the Board-only's File Cabinet under “Workshops.”​ ​​I welcome your feedback.<p>I'll reflect your comments and remove the draft status by <b>${DATE \"DDDD, MMMM D, YYYY\" +3D}</b>.<p>",
         ";caution": "<span style=\"font-size: x-large;\">⚠️</span>",
         ";checkmark": "<span style=\"font-size: x-large;\">✅</span>",
         ";confused": "<img src=\"https://em-content.zobj.net/source/skype/289/confused-face_1f615.png\" width=\"42\" height=\"42\" alt=\"Confused Face on Skype Emoticons 1.2\"/>",
@@ -44,11 +44,11 @@
         ";cwpuz": "Crossword Puzzle feedback<p>Sue,<p><font size=large face=\"georgia, serif\">Attached, please find a draft crossword puzzle for the next edition of the <i>Carriage Post</i>. I look forward (as always) to your comments.<p>Thanks.<p>",
         ";cwsub": "<style type=\"text/css\">div, li, p {font-size:large;}</style>Crossword puzzle submission for the ${DATE \"MMMM YYYY\" +3W} Carriage Post<p>Sue,<p>Please find a puzzle for the ${DATE \"MMMM YYYY\" +3W} <i>Carriage Post</i>, attached.<p><p>Thanks.<p>",
         ";date": "${DATE \"YYYY-MM-D\"}: ",
-        ";dmm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>Request to post draft ${DATE \"MMMM D, YYYY\" \"third Wednesday of this month\"} CPHA Board meeting minutes<p>Attached are draft CPHA Board minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of this month\"} meeting.<p>Please post them to the CPHA website.<p>​Thanks.<p>",
+        ";dmm": "<style type=\"text/css\">div, li, p {font-size:large;}</style>${CURSOR}Request to post draft ${DATE \"MMMM D, YYYY\" \"third Wednesday of this month\"} CPHA Board meeting minutes<p>Attached are draft CPHA Board minutes for its ${DATE \"MMMM D, YYYY\" \"third Wednesday of this month\"} meeting.<p>Please post them to the CPHA website.<p>​Thanks.<p>",
         ";dtime": "${DATE \"DDDD, MMMM D, YYYY, h:mm:ss a\"}",
         ";emb": "<span style=\"font-size: 2em;\">🫢</span>",
         ";explode": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/exploding-head_1f92f.gif\" width=\"42\" height=\"42\" alt=\"Exploding Head on Noto Color Emoji, Animated 14.0\"/>",
-        ";eyeroll": "<img src=\"https://gifdb.com/images/high/eye-roll-emoji-singing-cartoon-animation-ixx9s6eqp7vh86cz.gif\" width=\"42\" height=\"42\"  alt=\"Eye Roll Emoji GIFs | GIFDB.com\"/>",
+        ";eyeroll": "<img src=\"https://media.tenor.com/0vt7Jp33bDkAAAAC/face-with-rolling-eyes-joypixels.gif\" width=\"42\" height=\"42\"  alt=\"Eye Roll Emoji GIFs | GIFDB.com\"/>",
         ";eyes": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/eyes_1f440.gif\" width=\"42\" height=\"42\" alt=\"Eyes on Noto Color Emoji, Animated 14.0\"/>",
         ";fear": "<img src=\"https://em-content.zobj.net/source/skype/289/face-screaming-in-fear_1f631.png\" width=\"42\" height=\"42\" alt=\"Face Screaming in Fear on Skype Emoticons 1.2\"/>",
         ";flame": "<span style=\"font-size: x-large;\">🔥</span>",
@@ -57,7 +57,7 @@
         ";happy": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/grinning-face-with-big-eyes_1f603.gif\" width=\"42\" height=\"42 alt=\"Grinning Face with Big Eyes on Noto Color Emoji, Animated 14.0\"/>",
         ";hearteyes": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/smiling-face-with-heart-eyes_1f60d.gif\" width=\"42\" height=\"42\" alt=\"Smiling Face with Heart-Eyes on Noto Color Emoji, Animated 14.0\"/>",
         ";hmm": "<img src=\"https://em-content.zobj.net/source/microsoft-teams/337/thinking-face_1f914.png\" width=\"42\" height=\"42\" alt=\"Thinking Face on Microsoft Teams 1.0\"/>",
-        ";hr": "<hr><br>",
+        ";hr": "<hr>",
         ";hug": "<img src=\"https://1000logos.net/wp-content/uploads/2023/10/Hug-Emoji.png\" width=\"128\" height=\"96\" alt=\"Angry Face on Skype Emoticons 1.2\"/><p>",
         ";huh": "<img src=\"https://em-content.zobj.net/source/skype/289/confused-face_1f615.png\" width=\"42\" height=\"42\" alt=\"Confused Face on Skype Emoticons 1.2\"/>",
         ";idea": "<span style=\"font-size: x-large;\">💡</span>",
@@ -105,8 +105,9 @@
         ";tip": "<img src=\"https://www.nicepng.com/png/detail/242-2425894_tip-tip-png.png\" width=\"96\" height=\"48 alt=\"Tip\"/>",
         ";tm": "&trade;",
         ";todo": "<img src=\"https://4.bp.blogspot.com/-cQ7tZ56cvfU/ThSFJgw32pI/AAAAAAAAABU/sYFMkdGNaC8/s1600/todo-manager-icon.png\" width=\"42\" height=\"42\" alt=\"To Do\"/>",
-        ";visit": "cphaguardhouse@gmail.com<style type=\"text/css\">div, li, p {font-size:large;}</style><br>${CURSOR}VISITOR to visit the Costanzos at 25 Bay Magnolia Court<br>John and Tracey Costanzo expect <b>VISITORS</b> to visit us at 25 Bay Magnolia Court on <b>DATE</b>.",
+        ";visit": "<style type=\"text/css\">div, li, p {font-size:large;}</style>${CURSOR}cphaguardhouse@gmail.com<br>VISITOR to visit the Costanzos at 25 Bay Magnolia Court<br>John and Tracey Costanzo expect <b>VISITORS</b> to visit us at 25 Bay Magnolia Court on <b>DATE</b>.",
         ";warn": "<span style=\"font-size: x-large;\">⚠️</span>",
+        ";whistler": "<img src=\"https://gifdb.com/images/high/eye-roll-emoji-singing-cartoon-animation-ixx9s6eqp7vh86cz.gif\" width=\"42\" height=\"42\"  alt=\"Eye Roll Emoji GIFs | GIFDB.com\"/>",
         ";wink": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/winking-face_1f609.gif\" width=\"42\" height=\"42\"  alt=\"Winking Face on Noto Color Emoji, Animated 14.0\"/>",
         ";woohoo": "<span style=\"font-size: x-large;\">🎉🙌🥳</span>",
         ";woozy": "<span style=\"font-size: x-large;\">🥴</span>",
