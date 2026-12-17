@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rich Text HTML Expander
 // @namespace    http://tampermonkey.net/
-// @version      2026-12-16_20-29
+// @version      2026-12-16_20-47
 // @description  Intercepts typing and inserts an expansion text via native HTML paste handling
 // @match        *://*/*
 // @grant        none
@@ -105,7 +105,7 @@
         ";tip": "<img src=\"https://www.nicepng.com/png/detail/242-2425894_tip-tip-png.png\" width=\"96\" height=\"48 alt=\"Tip\"/>",
         ";tm": "&trade;",
         ";todo": "<img src=\"https://4.bp.blogspot.com/-cQ7tZ56cvfU/ThSFJgw32pI/AAAAAAAAABU/sYFMkdGNaC8/s1600/todo-manager-icon.png\" width=\"42\" height=\"42\" alt=\"To Do\"/>",
-        ";visit": "<style type=\"text/css\">div, li, p {font-size:large;}</style>${CURSOR}cphaguardhouse@gmail.com<br>VISITOR to visit the Costanzos at 25 Bay Magnolia Court<br>John and Tracey Costanzo expect <b>VISITORS</b> to visit us at 25 Bay Magnolia Court on <b>DATE</b>.",
+        ";visit": "<style type=\"text/css\">div, li, p {font-size:large;}</style>${CURSOR}cphaguardhouse@gmail.com<br>${VISITOR} to visit the Costanzos at 25 Bay Magnolia Court<br>John and Tracey Costanzo expect <b>${VISITOR}</b> to visit us at 25 Bay Magnolia Court on <b>${VISIT_DATE}</b>.",
         ";warn": "<span style=\"font-size: x-large;\">⚠️</span>",
         ";whistler": "<img src=\"https://gifdb.com/images/high/eye-roll-emoji-singing-cartoon-animation-ixx9s6eqp7vh86cz.gif\" width=\"42\" height=\"42\"  alt=\"Eye Roll Emoji GIFs | GIFDB.com\"/>",
         ";wink": "<img src=\"https://em-content.zobj.net/source/noto-emoji-animations/344/winking-face_1f609.gif\" width=\"42\" height=\"42\"  alt=\"Winking Face on Noto Color Emoji, Animated 14.0\"/>",
@@ -616,6 +616,43 @@
         }
     }
 
+    const TEMPLATE_TOKEN_REGEX = /\$\{([^{}]+)\}/g;
+
+    function isReservedTemplateToken( tokenName ) {
+        return tokenName === 'CURSOR' || tokenName === 'DATE' || /^DATE\s/.test( tokenName );
+    }
+
+    function resolveTemplateTokens( html ) {
+        const tokenNames = [ ];
+        const seen = new Set( );
+
+        for ( const match of html.matchAll( TEMPLATE_TOKEN_REGEX ) ) {
+            const tokenName = match[ 1 ];
+            if ( isReservedTemplateToken( tokenName ) || seen.has( tokenName ) ) {
+                continue;
+            }
+            seen.add( tokenName );
+            tokenNames.push( tokenName );
+        }
+
+        if ( tokenNames.length === 0 ) {
+            return html;
+        }
+
+        const values = new Map( );
+        for ( const tokenName of tokenNames ) {
+            const value = window.prompt( `Enter value for ${tokenName}:` );
+            if ( value === null ) {
+                return null;
+            }
+            values.set( tokenName, value );
+        }
+
+        return html.replace( TEMPLATE_TOKEN_REGEX, ( match, tokenName ) => {
+            return values.has( tokenName ) ? values.get( tokenName ) : match;
+        } );
+    }
+
     window.addEventListener( 'keydown', ( e ) => {
         if ( e.key.length > 1 && e.key !== 'Backspace' ) return;
 
@@ -634,7 +671,10 @@
             if ( buffer.endsWith( trigger ) ) {
                 e.preventDefault( );
                 buffer = '';
-                triggerNativePaste( html, trigger.length );
+                const expandedHtml = resolveTemplateTokens( html );
+                if ( expandedHtml !== null ) {
+                    triggerNativePaste( expandedHtml, trigger.length );
+                }
                 break;
             }
         }
