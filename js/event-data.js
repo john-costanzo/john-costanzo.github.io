@@ -1,4 +1,4 @@
-const eventDataVersion = "Thursday, 2026-12-17 08:03:00";
+const eventDataVersion = "Thursday, 2026-12-17 14:17:19";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -202,7 +202,7 @@ const events = [
         name: `Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet`,
         sort_time: "2026-01-15 19:00:00",
         end_time_formatted: "2026-01-15 23:59",
-        detail: "Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet Fri, Jan 15 Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet \n \n Dirty Logic is known across the Southeast for their faithful, inspired performances of the Steely Dan catalog, playing sold-out theaters with eleven musicians on stage. \n \n This show is something different . For one night only , Dirty Logic’s rhythm section comes to Hotel Eve to play these songs as an instrumental jazz quintet. Every song stays rooted in the originals you know and love, with the familiar melodies, grooves, and changes. From there, the band opens each one up with fresh instrumental interpretations and improvisation, bringing the songs to life in a new and unique way that only these players can. Underneath the studio polish, Becker and Fagen were deeply rooted in jazz, and this show celebrates that side of their music. \n \n If you love Dirty Logic, this is a rare chance to hear the players who drive that band up close, in an intimate jazz club setting. \n \n Featuring: \n Jonathan Cole, tenor saxophone \n Duane Simpson, guitar \n Alex Taub, keys \n Jake Wolf, bass \n Patrick Armitage, drums \n \n $25/Advance. Seating is limited, Reserve Early! \n \n \n Read More 07:00 PM SHOW 09:00 PM SHOW 11:00 PM SHOW",
+        detail: "Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet Fri, Jan 15 Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet \n \n Dirty Logic is known across the Southeast for their faithful, inspired performances of the Steely Dan catalog, playing sold-out theaters with eleven musicians on stage. \n \n This show is something different . For one night only , Dirty Logic’s rhythm section comes to Hotel Eve to play these songs as an instrumental jazz quintet. Every song stays rooted in the originals you know and love, with the familiar melodies, grooves, and changes. From there, the band opens each one up with fresh instrumental interpretations and improvisation, bringing the songs to life in a new and unique way that only these players can. Underneath the studio polish, Becker and Fagen were deeply rooted in jazz, and this show celebrates that side of their music. \n \n If you love Dirty Logic, this is a rare chance to hear the players who drive that band up close, in an intimate jazz club setting. \n \n Featuring: \n Jonathan Cole, tenor saxophone \n Duane Simpson, guitar \n Alex Taub, keys \n Jake Wolf, bass \n Patrick Armitage, drums \n \n $25/Advance. Seating is limited, Reserve Early! \n \n \n Read More (SOLD OUT) 07:00 PM SHOW 09:00 PM SHOW 11:00 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -214,7 +214,7 @@ const events = [
         name: `Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet`,
         sort_time: "2026-01-15 21:00:00",
         end_time_formatted: "2026-01-15 23:59",
-        detail: "Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet Fri, Jan 15 Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet \n \n Dirty Logic is known across the Southeast for their faithful, inspired performances of the Steely Dan catalog, playing sold-out theaters with eleven musicians on stage. \n \n This show is something different . For one night only , Dirty Logic’s rhythm section comes to Hotel Eve to play these songs as an instrumental jazz quintet. Every song stays rooted in the originals you know and love, with the familiar melodies, grooves, and changes. From there, the band opens each one up with fresh instrumental interpretations and improvisation, bringing the songs to life in a new and unique way that only these players can. Underneath the studio polish, Becker and Fagen were deeply rooted in jazz, and this show celebrates that side of their music. \n \n If you love Dirty Logic, this is a rare chance to hear the players who drive that band up close, in an intimate jazz club setting. \n \n Featuring: \n Jonathan Cole, tenor saxophone \n Duane Simpson, guitar \n Alex Taub, keys \n Jake Wolf, bass \n Patrick Armitage, drums \n \n $25/Advance. Seating is limited, Reserve Early! \n \n \n Read More 07:00 PM SHOW 09:00 PM SHOW 11:00 PM SHOW",
+        detail: "Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet Fri, Jan 15 Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet \n \n Dirty Logic is known across the Southeast for their faithful, inspired performances of the Steely Dan catalog, playing sold-out theaters with eleven musicians on stage. \n \n This show is something different . For one night only , Dirty Logic’s rhythm section comes to Hotel Eve to play these songs as an instrumental jazz quintet. Every song stays rooted in the originals you know and love, with the familiar melodies, grooves, and changes. From there, the band opens each one up with fresh instrumental interpretations and improvisation, bringing the songs to life in a new and unique way that only these players can. Underneath the studio polish, Becker and Fagen were deeply rooted in jazz, and this show celebrates that side of their music. \n \n If you love Dirty Logic, this is a rare chance to hear the players who drive that band up close, in an intimate jazz club setting. \n \n Featuring: \n Jonathan Cole, tenor saxophone \n Duane Simpson, guitar \n Alex Taub, keys \n Jake Wolf, bass \n Patrick Armitage, drums \n \n $25/Advance. Seating is limited, Reserve Early! \n \n \n Read More (SOLD OUT) 07:00 PM SHOW 09:00 PM SHOW 11:00 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -226,7 +226,7 @@ const events = [
         name: `Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet`,
         sort_time: "2026-01-15 23:00:00",
         end_time_formatted: "2026-01-15 23:59",
-        detail: "Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet Fri, Jan 15 Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet \n \n Dirty Logic is known across the Southeast for their faithful, inspired performances of the Steely Dan catalog, playing sold-out theaters with eleven musicians on stage. \n \n This show is something different . For one night only , Dirty Logic’s rhythm section comes to Hotel Eve to play these songs as an instrumental jazz quintet. Every song stays rooted in the originals you know and love, with the familiar melodies, grooves, and changes. From there, the band opens each one up with fresh instrumental interpretations and improvisation, bringing the songs to life in a new and unique way that only these players can. Underneath the studio polish, Becker and Fagen were deeply rooted in jazz, and this show celebrates that side of their music. \n \n If you love Dirty Logic, this is a rare chance to hear the players who drive that band up close, in an intimate jazz club setting. \n \n Featuring: \n Jonathan Cole, tenor saxophone \n Duane Simpson, guitar \n Alex Taub, keys \n Jake Wolf, bass \n Patrick Armitage, drums \n \n $25/Advance. Seating is limited, Reserve Early! \n \n \n Read More 07:00 PM SHOW 09:00 PM SHOW 11:00 PM SHOW",
+        detail: "Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet Fri, Jan 15 Dirty Logic Presents: Babylon Brothers | The Music of Steely Dan, Reimagined for Jazz Quintet \n \n Dirty Logic is known across the Southeast for their faithful, inspired performances of the Steely Dan catalog, playing sold-out theaters with eleven musicians on stage. \n \n This show is something different . For one night only , Dirty Logic’s rhythm section comes to Hotel Eve to play these songs as an instrumental jazz quintet. Every song stays rooted in the originals you know and love, with the familiar melodies, grooves, and changes. From there, the band opens each one up with fresh instrumental interpretations and improvisation, bringing the songs to life in a new and unique way that only these players can. Underneath the studio polish, Becker and Fagen were deeply rooted in jazz, and this show celebrates that side of their music. \n \n If you love Dirty Logic, this is a rare chance to hear the players who drive that band up close, in an intimate jazz club setting. \n \n Featuring: \n Jonathan Cole, tenor saxophone \n Duane Simpson, guitar \n Alex Taub, keys \n Jake Wolf, bass \n Patrick Armitage, drums \n \n $25/Advance. Seating is limited, Reserve Early! \n \n \n Read More (SOLD OUT) 07:00 PM SHOW 09:00 PM SHOW 11:00 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -3936,6 +3936,18 @@ const events = [
         end_time_formatted: "2027-01-29 21:00",
         detail: "Based in Asheville, Somewhat Petty is a high-energy tribute to Tom Petty & The Heartbreakers that captures the sound, soul, and spirit of one of rock’s most beloved artists. Known ...\nRead More",
         location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
+    },
+    {
+        url: "https://calendar.google.com/calendar/embed?src=cpha.social.chair%40gmail.com&ctz=America%2FNew_York&mode=agenda",
+        venue: "Carriage Park",
+        event_date: "2027-02-02",
+        start_time: "7:30 PM",
+        end_time: "9:00 PM",
+        name: `Meet the (Board) Candidates night`,
+        sort_time: "2027-02-02 19:30:00",
+        end_time_formatted: "2027-02-02 21:00:00",
+        detail: "None",
+        location: "Carriage Park",
     },
     {
         url: "https://guidonbrewing.com/event",
