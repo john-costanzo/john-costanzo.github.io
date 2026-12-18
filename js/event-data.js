@@ -1,4 +1,4 @@
-const eventDataVersion = "Friday, 2026-12-18 11:12:10";
+const eventDataVersion = "Friday, 2026-12-18 14:18:53";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -2814,7 +2814,7 @@ const events = [
         venue: "New Years Eve",
         event_date: "2026-12-31",
         start_time: "10:00 pm",
-        end_time: "11:59 pm",
+        end_time: "1:00 am",
         name: `The White New Years Eve Dance Party`,
         sort_time: "2026-12-31 22:00:00",
         end_time_formatted: "2026-12-31 23:59:59",
@@ -4270,7 +4270,7 @@ const events = [
         name: `Samantha Fish w/ JD Simo`,
         sort_time: "2027-03-04 19:00:00",
         end_time_formatted: "2027-03-04 21:00",
-        detail: "On Sale Wednesday at 10am",
+        detail: "On Sale Now",
         location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
     },
     {
@@ -4306,7 +4306,7 @@ const events = [
         name: `Anders Osborne`,
         sort_time: "2027-03-07 19:00:00",
         end_time_formatted: "2027-03-07 21:00",
-        detail: "On Sale Friday, December 18th at Noon EST",
+        detail: "On Sale Now",
         location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
     },
     {
@@ -4534,7 +4534,7 @@ const events = [
         name: `Steep Canyon Rangers`,
         sort_time: "2027-05-21 19:00:00",
         end_time_formatted: "2027-05-21 21:00",
-        detail: "On Sale Friday at Noon",
+        detail: "On Sale Now",
         location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
     },
     {
