@@ -504,6 +504,45 @@ function isTimeString( timeStr ) {
 }
 
 /**
+ * Converts a 24-hour time string ("HH:MM" or "HH:MM:SS") to 12-hour format ("h:mm am/pm").
+ * @param {string} time24 - The 24-hour time string.
+ * @returns {string} The 12-hour time string.
+ */
+function format24HourTo12Hour( time24 ) {
+    const match = time24.match( /^(\d{1,2}):(\d{2})(?::\d{2})?$/ );
+    if ( !match ) return time24;
+    let hour = parseInt( match[ 1 ], 10 );
+    const minute = match[ 2 ];
+    const ampm = hour >= 12 ? "pm" : "am";
+    hour = hour % 12 || 12;
+    return `${hour}:${minute} ${ampm}`;
+}
+
+/**
+ * Derives a display start time string from event.sort_time ("YYYY-MM-DD HH:MM:SS").
+ * @param {string} sortTime - The sort_time timestamp.
+ * @returns {string} The formatted start time, or "¿" if unspecified.
+ */
+function deriveStartTime( sortTime ) {
+    if ( !sortTime ) return "¿";
+    const timePart = sortTime.split( " " )[ 1 ];
+    if ( !timePart || timePart.startsWith( "00:00" ) ) return "¿";
+    return format24HourTo12Hour( timePart );
+}
+
+/**
+ * Derives a display end time string from event.end_time_formatted ("YYYY-MM-DD HH:MM[:SS]").
+ * @param {string} endTimeFormatted - The end_time_formatted timestamp.
+ * @returns {string} The formatted end time, or "?" if unspecified.
+ */
+function deriveEndTime( endTimeFormatted ) {
+    if ( !endTimeFormatted ) return "?";
+    const timePart = endTimeFormatted.split( " " )[ 1 ];
+    if ( !timePart || timePart.startsWith( "23:59" ) ) return "?";
+    return format24HourTo12Hour( timePart );
+}
+
+/**
  * Renders the events on the page.
  * @param {Array<Object>} eventsByDate - The list of events grouped by date.
  * @param {boolean} [clusterVenues=false] - Whether to cluster events by venue.
@@ -622,8 +661,11 @@ function renderEvents( eventsByDate, clusterVenues = false ) {
             venueElement.rel = "noopener noreferrer";
             venueElement.textContent = event.venue;
 
+            const startTime = deriveStartTime( event.sort_time );
+            const endTime = deriveEndTime( event.end_time_formatted );
+
             const timeElement = document.createElement( "span" );
-            const event_time = event.start_time + " - " + event.end_time;
+            const event_time = startTime + " - " + endTime;
             timeElement.className = "time";
             timeElement.textContent = formatTime( event_time ) + ":    ";
 
@@ -639,12 +681,12 @@ function renderEvents( eventsByDate, clusterVenues = false ) {
             const start_time_string =
                 event.event_date +
                 " " +
-                ( isTimeString( event.start_time ) ? event.start_time : "12:01:00 am" );
+                ( isTimeString( startTime ) ? startTime : "12:01:00 am" );
             const start = toUTCFormat( start_time_string );
             const end_time_string =
                 event.event_date +
                 " " +
-                ( isTimeString( event.end_time ) ? event.end_time : "11:59:00 pm" );
+                ( isTimeString( endTime ) ? endTime : "11:59:00 pm" );
             const end = toUTCFormat( end_time_string );
 
             addCalendarElement = createCalendarDispatcher(
