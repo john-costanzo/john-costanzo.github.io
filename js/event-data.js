@@ -1,4 +1,4 @@
-const eventDataVersion = "Sunday, 2026-12-20 19:00:39";
+const eventDataVersion = "Sunday, 2026-12-20 20:05:42";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1110,16 +1110,6 @@ const events = [
         end_time_formatted: "2026-12-19 21:00",
         detail: "None",
         location: "Boldrock 72 School House Road, Mills River, NC 28759",
-    },
-    {
-        url: "https://dryfallsbrewing.com",
-        venue: "Dry Falls",
-        event_date: "2026-12-20",
-        name: `Food Truck: Papa's Express`,
-        sort_time: "2026-12-20 12:00:00",
-        end_time_formatted: "2026-12-20 20:00",
-        detail: "None",
-        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
         url: "https://www.sabrewery.com/events/2026-12",
@@ -2948,6 +2938,16 @@ const events = [
         name: `Food Truck: Papa's Express`,
         sort_time: "2027-01-24 12:00:00",
         end_time_formatted: "2027-01-24 20:00",
+        detail: "None",
+        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
+    },
+    {
+        url: "https://dryfallsbrewing.com",
+        venue: "Dry Falls",
+        event_date: "2027-01-25",
+        name: `Food Truck:`,
+        sort_time: "2027-01-25 00:00:00",
+        end_time_formatted: "2027-01-25 00:00",
         detail: "None",
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
