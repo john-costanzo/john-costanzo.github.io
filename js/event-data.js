@@ -1,4 +1,4 @@
-const eventDataVersion = "Monday, 2026-12-21 14:02:38";
+const eventDataVersion = "Monday, 2026-12-21 20:02:49";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1122,26 +1122,6 @@ const events = [
         location: "Stoneashe 736 Green Mountain Rd. Hendersonville, NC 28792",
     },
     {
-        url: "https://southerwilliams.com/events",
-        venue: "Souther Williams",
-        event_date: "2026-12-21",
-        name: `Mah Jongg Monday at the Vineyard`,
-        sort_time: "2026-12-21 11:00:00",
-        end_time_formatted: "2026-12-21 13:00",
-        detail: "Who says Mondays have to be boring?\nTrade the office chair for a vineyard view and join us for Mah Jongg Open Play on Monday’s from 11:00am-1:00pm at Souther Williams Vineyard.\nBring your board, bring your friends, or pull up a chair and meet some new ones. Between the clack of the tiles and the swirl of a wine glass, Mondays suddenly become something to look forward to. If you don’t have a board no worries, there is always a table to play at with friends.\nOpen Play 11-1pm\nAward-Winning NC Wines\nNew Friends Welcome\nRelaxing Vineyard Setting\nLet us know you’re coming so we can have tables set up for you and your crew. ([email protected]) also let us know if you are a beginner or experienced player.\nMust be 21+ to play.",
-        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
-    },
-    {
-        url: "https://dryfallsbrewing.com",
-        venue: "Dry Falls",
-        event_date: "2026-12-21",
-        name: `Food Truck: Toasted Cuban`,
-        sort_time: "2026-12-21 16:00:00",
-        end_time_formatted: "2026-12-21 20:00",
-        detail: "None",
-        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
-    },
-    {
         url: "https://www.millsriverbrewingco.com/events",
         venue: "Mills River Brewing",
         event_date: "2026-12-21",
@@ -1798,7 +1778,7 @@ const events = [
         name: `QUEST: An All-Star Exploration of Modern Jazz`,
         sort_time: "2026-12-30 19:00:00",
         end_time_formatted: "2026-12-30 23:59",
-        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n 07:00 PM SHOW 08:30 PM SHOW",
+        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n 07:00 PM SHOW (SOLD OUT) 08:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -1808,7 +1788,7 @@ const events = [
         name: `QUEST: An All-Star Exploration of Modern Jazz`,
         sort_time: "2026-12-30 20:30:00",
         end_time_formatted: "2026-12-30 23:59",
-        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n 07:00 PM SHOW 08:30 PM SHOW",
+        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n 07:00 PM SHOW (SOLD OUT) 08:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -2862,6 +2842,16 @@ const events = [
         location: "Peace Center SW corner of Broad St. and Main St. Downtown Greenville, South Carolina",
     },
     {
+        url: "https://festivalnet.com/fairs-and-festivals?miles=25&zip=28791&page=1",
+        venue: "Festival Net",
+        event_date: "2027-01-23",
+        name: `Reptiday Asheville Reptile & Exotic Animal Expo (Jan 23 -> Jan 24)`,
+        sort_time: "2027-01-23 00:00:00",
+        end_time_formatted: "2027-01-23 23:59",
+        detail: "<a href='https://festivalnet.com/72763/Fletcher-North-Carolina/Pet-themed-Events/Reptiday-Asheville-Reptile-Exotic-Animal-Expo' target='_blank'> <em>link</em></a>",
+        location: "Festival Net Reptiday Asheville Reptile & Exotic Animal Expo",
+    },
+    {
         url: "https://www.peacecenter.org/events",
         venue: "Peace Center",
         event_date: "2027-01-23",
@@ -2892,6 +2882,16 @@ const events = [
         location: "Burnt Shirt 2695 Sugarloaf Road Vintners Table, Hendersonville, NC 28792",
     },
     {
+        url: "https://festivalnet.com/fairs-and-festivals?miles=25&zip=28791&page=1",
+        venue: "Festival Net",
+        event_date: "2027-01-24",
+        name: `Reptiday Asheville Reptile & Exotic Animal Expo (Jan 23 -> Jan 24)`,
+        sort_time: "2027-01-24 00:00:00",
+        end_time_formatted: "2027-01-24 23:59",
+        detail: "<a href='https://festivalnet.com/72763/Fletcher-North-Carolina/Pet-themed-Events/Reptiday-Asheville-Reptile-Exotic-Animal-Expo' target='_blank'> <em>link</em></a>",
+        location: "Festival Net Reptiday Asheville Reptile & Exotic Animal Expo",
+    },
+    {
         url: "https://dryfallsbrewing.com",
         venue: "Dry Falls",
         event_date: "2027-01-24",
@@ -2920,6 +2920,16 @@ const events = [
         end_time_formatted: "2027-01-26 15:30:00",
         detail: "None",
         location: "Carriage Park",
+    },
+    {
+        url: "https://dryfallsbrewing.com",
+        venue: "Dry Falls",
+        event_date: "2027-01-26",
+        name: `Food Truck: Taco Bus`,
+        sort_time: "2027-01-26 16:00:00",
+        end_time_formatted: "2027-01-26 20:00",
+        detail: "None",
+        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
         url: "https://guidonbrewing.com/event",
