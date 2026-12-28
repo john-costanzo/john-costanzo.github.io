@@ -1,4 +1,4 @@
-const eventDataVersion = "Monday, 2026-12-28 08:36:48";
+const eventDataVersion = "Monday, 2026-12-28 14:36:04";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1210,16 +1210,6 @@ const events = [
         end_time_formatted: "2026-12-26 21:00",
         detail: "None",
         location: "Boldrock 72 School House Road, Mills River, NC 28759",
-    },
-    {
-        url: "https://southerwilliams.com/events",
-        venue: "Souther Williams",
-        event_date: "2026-12-28",
-        name: `Mah Jongg Monday Open Play`,
-        sort_time: "2026-12-28 11:00:00",
-        end_time_formatted: "2026-12-28 13:00",
-        detail: "Who says Mondays have to be boring?\nTrade the office chair for a vineyard view and join us for Mah Jongg Open Play on Monday’s from 11:00am-1:00pm at Souther Williams Vineyard.\nBring your board, bring your friends, or pull up a chair and meet some new ones. Between the clack of the tiles and the swirl of a wine glass, Mondays suddenly become something to look forward to. If you don’t have a board no worries, there is always a table to play at with friends.\nOpen Play 11-1pm\nAward-Winning NC Wines\nNew Friends Welcome\nRelaxing Vineyard Setting\nLet us know you’re coming so we can have tables set up for you and your crew. ([email protected]) also let us know if you are a beginner or experienced player.\nMust be 21+ to play.",
-        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
     },
     {
         url: "https://dryfallsbrewing.com",
