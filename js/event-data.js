@@ -1,4 +1,4 @@
-const eventDataVersion = "Monday, 2026-12-28 14:36:04";
+const eventDataVersion = "Monday, 2026-12-28 20:02:32";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1212,16 +1212,6 @@ const events = [
         location: "Boldrock 72 School House Road, Mills River, NC 28759",
     },
     {
-        url: "https://dryfallsbrewing.com",
-        venue: "Dry Falls",
-        event_date: "2026-12-28",
-        name: `Food Truck: Toasted Cuban`,
-        sort_time: "2026-12-28 16:00:00",
-        end_time_formatted: "2026-12-28 20:00",
-        detail: "None",
-        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
-    },
-    {
         url: "https://calendar.google.com/calendar/u/0/embed?mode=agenda&src=trailsidebrewingco@gmail.com&ctz=America/New_York",
         venue: "Trailside",
         event_date: "2026-12-28",
@@ -1358,7 +1348,7 @@ const events = [
         name: `QUEST: An All-Star Exploration of Modern Jazz`,
         sort_time: "2026-12-30 19:00:00",
         end_time_formatted: "2026-12-30 23:59",
-        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n (SOLD OUT) 07:00 PM SHOW (SOLD OUT) 08:30 PM SHOW",
+        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n 07:00 PM SHOW (SOLD OUT) 08:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -1368,7 +1358,7 @@ const events = [
         name: `QUEST: An All-Star Exploration of Modern Jazz`,
         sort_time: "2026-12-30 20:30:00",
         end_time_formatted: "2026-12-30 23:59",
-        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n (SOLD OUT) 07:00 PM SHOW (SOLD OUT) 08:30 PM SHOW",
+        detail: "QUEST: An All-Star Exploration of Modern Jazz Wed, Dec 30 Quest. An exploration of music and artistic expression through new and well-worn compositions, solo and group improvisations, and statements of adventure, sorrow, celebration, and jealousy. \n \n Welcome to a new journey through the page and into the collective ambitions of four extraordinary musicians. Bringing together their unique musical backgrounds and influences, Quest is a brand-new endeavor rooted in artistic expression, spontaneous improvisation, and the possibilities of creating something together. \n \n Brought to you by an exceptional lineup of musicians whose work spans Grammy Award-winning ensembles, acclaimed jazz projects, and international stages: \n \n Justin Stanton - Keyboard (Snarky Puppy) \n Quinn Sternberg - Bass (Mind Beach, Charlie Ballentine) \n Jaze Uries - Drums (Okonski, Get Right Band) \n Jacob Rodriguez - Saxophone (The Core, Michael Bublé) \n \n Join us at Hotel Eve for an evening of adventurous musicianship, inspired improvisation, and a new journey into the unexpected. \n \n Tickets & Seating \n $15 Advance: Claim your preferred table here and enjoy guaranteed seating! \n Feeling spontaneous? Risk it at the door! (Subject to availability) \n Pay What You Can Option for Local Musicians: Available exclusively at the door as general admission. \n \n See you there! \n 07:00 PM SHOW (SOLD OUT) 08:30 PM SHOW",
         location: "Hotel Eve 56 N Lexington Ave, Asheville, NC 28801",
     },
     {
@@ -1380,6 +1370,16 @@ const events = [
         end_time_formatted: "2026-12-31 00:00",
         detail: "None",
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
+    },
+    {
+        url: "https://calendar.google.com/calendar/u/0/embed?mode=agenda&src=trailsidebrewingco@gmail.com&ctz=America/New_York",
+        venue: "Trailside",
+        event_date: "2026-12-31",
+        name: `New Years Eve Hours: 11:30a-9pm`,
+        sort_time: "2026-12-31 00:00:00",
+        end_time_formatted: "2026-12-31 23:59",
+        detail: "None",
+        location: "Trailside 873 Lennox Park Drive Hendersonville NC 28739",
     },
     {
         url: "https://venunite.com/events/nye-countdown-to-noon-and-confetti-drop-at-hands-on-childrens-museum",
@@ -1427,7 +1427,7 @@ const events = [
         event_date: "2026-12-31",
         name: `New Years Eve Celebration with the Hendersonville Swing Band`,
         sort_time: "2026-12-31 18:00:00",
-        end_time_formatted: "2026-12-31 20:00",
+        end_time_formatted: "2026-12-31 21:00",
         detail: "None",
         location: "Trailside 873 Lennox Park Drive Hendersonville NC 28739",
     },
@@ -1540,6 +1540,16 @@ const events = [
         end_time_formatted: "2027-01-01 23:59",
         detail: "None",
         location: "Stoneashe 736 Green Mountain Rd. Hendersonville, NC 28792",
+    },
+    {
+        url: "https://calendar.google.com/calendar/u/0/embed?mode=agenda&src=trailsidebrewingco@gmail.com&ctz=America/New_York",
+        venue: "Trailside",
+        event_date: "2027-01-01",
+        name: `New Years Day Hours: 11:30a-10p`,
+        sort_time: "2027-01-01 00:00:00",
+        end_time_formatted: "2027-01-01 23:59",
+        detail: "None",
+        location: "Trailside 873 Lennox Park Drive Hendersonville NC 28739",
     },
     {
         url: "https://southerwilliams.com/events",
@@ -1950,6 +1960,16 @@ const events = [
         end_time_formatted: "2027-01-09 20:00",
         detail: "None",
         location: "Trailside 873 Lennox Park Drive Hendersonville NC 28739",
+    },
+    {
+        url: "https://millsriver.boldrock.com/taproomevents",
+        venue: "Boldrock",
+        event_date: "2027-01-09",
+        name: `Bonfire Night & Christmas Tree Burning`,
+        sort_time: "2027-01-09 18:00:00",
+        end_time_formatted: "2027-01-09 21:00",
+        detail: "None",
+        location: "Boldrock 72 School House Road, Mills River, NC 28759",
     },
     {
         url: "https://calendar.google.com/calendar/u/0/embed?mode=agenda&src=trailsidebrewingco@gmail.com&ctz=America/New_York",
@@ -2888,6 +2908,16 @@ const events = [
         name: `Food Truck: Papa's Express`,
         sort_time: "2027-01-31 12:00:00",
         end_time_formatted: "2027-01-31 20:00",
+        detail: "None",
+        location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
+    },
+    {
+        url: "https://dryfallsbrewing.com",
+        venue: "Dry Falls",
+        event_date: "2027-02-01",
+        name: `Food Truck:`,
+        sort_time: "2027-02-01 00:00:00",
+        end_time_formatted: "2027-02-01 00:00",
         detail: "None",
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
