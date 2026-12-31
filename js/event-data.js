@@ -1,4 +1,4 @@
-const eventDataVersion = "Thursday, 2026-12-31 08:06:00";
+const eventDataVersion = "Thursday, 2026-12-31 14:02:38";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -1542,6 +1542,16 @@ const events = [
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
     },
     {
+        url: "https://www.sabrewery.com/events/2027-01",
+        venue: "Southern App",
+        event_date: "2027-01-02",
+        name: `Saturday Yoga Class`,
+        sort_time: "2027-01-02 12:00:00",
+        end_time_formatted: "2027-01-02 13:00",
+        detail: "Get your weekend off to a great start with our Saturday yoga class at the brewery!\nBring your own yoga mat and props and enjoy a great workout and stress relief.\nClass…",
+        location: "Southern App 822 Locust St, Hendersonville, NC 28792",
+    },
+    {
         url: "https://southerwilliams.com/events",
         venue: "Souther Williams",
         event_date: "2027-01-02",
@@ -2542,16 +2552,6 @@ const events = [
         location: "Guidon 415 8th Avenue E., Hendersonville, NC 28792",
     },
     {
-        url: "https://sierranevada.com/events/mills-river",
-        venue: "Sierra Nevada",
-        event_date: "2027-01-22",
-        name: `North Mississippi Allstars`,
-        sort_time: "2027-01-22 19:00:00",
-        end_time_formatted: "2027-01-22 22:00",
-        detail: "Their 2025 show sold out, so get your tickets while you can!",
-        location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
-    },
-    {
         url: "https://dryfallsbrewing.com",
         venue: "Dry Falls",
         event_date: "2027-01-22",
@@ -2560,6 +2560,16 @@ const events = [
         end_time_formatted: "2027-01-22 21:00",
         detail: "None",
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
+    },
+    {
+        url: "https://sierranevada.com/events/mills-river",
+        venue: "Sierra Nevada",
+        event_date: "2027-01-22",
+        name: `North Mississippi Allstars`,
+        sort_time: "2027-01-22 19:00:00",
+        end_time_formatted: "2027-01-22 22:00",
+        detail: "Their 2025 show sold out, so get your tickets while you can!",
+        location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
     },
     {
         url: "https://www.peacecenter.org/events",
@@ -2772,16 +2782,6 @@ const events = [
         location: "Guidon 415 8th Avenue E., Hendersonville, NC 28792",
     },
     {
-        url: "https://sierranevada.com/events/mills-river",
-        venue: "Sierra Nevada",
-        event_date: "2027-01-29",
-        name: `Somewhat Petty`,
-        sort_time: "2027-01-29 19:00:00",
-        end_time_formatted: "2027-01-29 21:00",
-        detail: "Based in Asheville, Somewhat Petty is a high-energy tribute to Tom Petty & The Heartbreakers that captures the sound, soul, and spirit of one of rock’s most beloved artists. Known ...\nRead More",
-        location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
-    },
-    {
         url: "https://dryfallsbrewing.com",
         venue: "Dry Falls",
         event_date: "2027-01-29",
@@ -2790,6 +2790,16 @@ const events = [
         end_time_formatted: "2027-01-29 21:00",
         detail: "None",
         location: "Dry Falls 425 Kanuga Rd, Hendersonville, NC 28739",
+    },
+    {
+        url: "https://sierranevada.com/events/mills-river",
+        venue: "Sierra Nevada",
+        event_date: "2027-01-29",
+        name: `Somewhat Petty`,
+        sort_time: "2027-01-29 19:00:00",
+        end_time_formatted: "2027-01-29 21:00",
+        detail: "Based in Asheville, Somewhat Petty is a high-energy tribute to Tom Petty & The Heartbreakers that captures the sound, soul, and spirit of one of rock’s most beloved artists. Known ...\nRead More",
+        location: "Sierra Nevada 100 Sierra Nevada Way Mills River, NC 28732",
     },
     {
         url: "https://www.peacecenter.org/events",
