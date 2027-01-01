@@ -1,4 +1,4 @@
-const eventDataVersion = "Friday, 2027-01-01 08:02:31";
+const eventDataVersion = "Friday, 2027-01-01 10:17:32";
 console.log(`eventDataVersion = ${eventDataVersion}`);
 const events = [
     {
@@ -882,6 +882,16 @@ const events = [
         location: "Southern App 822 Locust St, Hendersonville, NC 28792",
     },
     {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2027-01-02",
+        name: `Food Truck - Grass Roots Pizza`,
+        sort_time: "2027-01-02 12:00:00",
+        end_time_formatted: "2027-01-02 17:00",
+        detail: "Farm to Fire Locally sourced ingredients on handmade sourdough crust.",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
+    },
+    {
         url: "https://www.millsriverbrewingco.com/events",
         venue: "Mills River Brewing",
         event_date: "2027-01-02",
@@ -1310,6 +1320,16 @@ const events = [
         end_time_formatted: "2027-01-09 16:00",
         detail: "None",
         location: "Burnt Shirt 2695 Sugarloaf Road Vintners Table, Hendersonville, NC 28792",
+    },
+    {
+        url: "https://southerwilliams.com/events",
+        venue: "Souther Williams",
+        event_date: "2027-01-09",
+        name: `Live Music in the Vines with Frances Eliza`,
+        sort_time: "2027-01-09 14:00:00",
+        end_time_formatted: "2027-01-09 17:00",
+        detail: "Distinctive Wines. Live Music. Unexpected Discoveries.\nNot your ordinary wine destination.\nTucked away in a scenic valley between Asheville and Hendersonville, Souther Williams Vineyard in Fletcher, NC, is a hidden gem for those who appreciate award-winning wines, uncommon varietals and experiences a little outside the ordinary.\nDiscover a new favorite wine while enjoying Frances Eliza on our Vineyard Vibes Stage. Originally from Raleigh, this Asheville-based singer-songwriter, guitarist and jazz vocalist blends jazz, indie folk and pop with intricate melodies and candid lyrics about human relationships. She earned a BFA in Jazz and Contemporary Music from UNC Asheville in spring 2022.\nCome for the wine. Stay for the experience.\nMake a Day of It\nStart your visit with our Hike & Sip Tour at 11 AM. Explore the vines and discover distinctive wines before an afternoon of live music. Reservations required 48 hours in advance; contact us for last-minute availability.\nKnow Before You Go\n\n21+ Only: All guests must be 21 or older, including non-drinkers. No exceptions.\nLive Music: Complimentary; no reservations required.\nSeating: First come, first served.\nLarge Groups: Coming with a group of 8 or more? Please give us a heads-up so we can prepare for your visit. Seating remains first come, first served.\nFood Trucks: Not today but we offer Charcuterie Boards and snacks for your enjoyment\nDog Friendly: Leashed dogs welcome.\nOutside Alcohol & Coolers: Not permitted.\n\nWhere the Mountains Meet the Vines.",
+        location: "Souther Williams 655 Hoopers Creek Rd. Fletcher, NC 28732",
     },
     {
         url: "https://calendar.google.com/calendar/u/0/embed?mode=agenda&src=trailsidebrewingco@gmail.com&ctz=America/New_York",
